@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "excalidraw",
+  "version": "0.1.0",
+  "description": "Draws Excalidraw diagrams through Excalidraw's hosted MCP server.",
+  "extensions": {
+    "work.fide": {
+      "mcpServers": {
+        "excalidraw": {
+          "tools": [
+            "read_me",
+            "create_view"
+          ]
+        }
+      }
+    }
+  }
+}

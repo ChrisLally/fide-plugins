@@ -1,0 +1,10 @@
+{
+  "name": "linear",
+  "version": "0.1.0",
+  "description": "Reads and updates Linear issues, projects, and teams through Linear's hosted MCP server.",
+  "network": {
+    "hosts": [
+      "mcp.linear.app"
+    ]
+  }
+}

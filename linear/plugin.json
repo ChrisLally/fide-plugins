@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linear",
+  "version": "0.1.0",
+  "description": "Reads and updates Linear issues, projects, and teams through Linear's hosted MCP server.",
+  "extensions": {
+    "work.fide": {
+      "hooks": [
+        {
+          "event": "thread.settled",
+          "server": "linear",
+          "tool": "save_comment",
+          "input": {
+            "issueId": "${issues.linear.0.key}",
+            "body": "Fide thread \"${thread.title}\" is settled.\n\n${reply.text}"
+          }
+        }
+      ]
+    }
+  }
+}

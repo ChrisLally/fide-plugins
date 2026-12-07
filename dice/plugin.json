@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dice",
+  "version": "0.1.0",
+  "description": "Rolls dice and flips coins through two bundled MCP servers.",
+  "extensions": {
+    "work.fide": {
+      "inputs": {
+        "default_sides": {
+          "type": "number",
+          "title": "Default sides",
+          "description": "Number of sides a die has when a roll doesn't say.",
+          "default": 6,
+          "min": 2,
+          "max": 1000
+        }
+      },
+      "mcpServers": {
+        "dice": {
+          "env": {
+            "DICE_DEFAULT_SIDES": "${inputs.default_sides}"
+          }
+        }
+      }
+    }
+  }
+}

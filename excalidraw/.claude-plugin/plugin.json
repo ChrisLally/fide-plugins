@@ -1,0 +1,10 @@
+{
+  "name": "excalidraw",
+  "version": "0.1.0",
+  "description": "Draws Excalidraw diagrams through Excalidraw's hosted MCP server.",
+  "network": {
+    "hosts": [
+      "mcp.excalidraw.com"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "joke",
+  "version": "0.1.0",
+  "description": "Tells a short programming joke, about the current project when it can."
+}

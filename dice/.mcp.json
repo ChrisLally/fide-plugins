@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "dice": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/dice.mjs"
+      ],
+      "env": {
+        "DICE_DEFAULT_SIDES": "${user_config.default_sides}"
+      }
+    },
+    "coin": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/coin.mjs"
+      ]
+    }
+  }
+}

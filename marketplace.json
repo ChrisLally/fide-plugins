@@ -1,0 +1,46 @@
+{
+  "name": "fide-plugins",
+  "description": "Example Agent Plugins 1.0.0 packages for Fide.",
+  "plugins": [
+    {
+      "name": "dice",
+      "source": "./dice",
+      "version": "0.1.0",
+      "category": "examples",
+      "tags": ["mcp", "stdio", "inputs"],
+      "description": "Rolls dice and flips coins through two bundled MCP servers."
+    },
+    {
+      "name": "excalidraw",
+      "source": "./excalidraw",
+      "version": "0.1.0",
+      "category": "diagrams",
+      "tags": ["mcp", "remote", "diagrams"],
+      "description": "Draws Excalidraw diagrams through Excalidraw's hosted MCP server."
+    },
+    {
+      "name": "joke",
+      "source": "./joke",
+      "version": "0.1.0",
+      "category": "examples",
+      "tags": ["skills"],
+      "description": "Tells a short programming joke, about the current project when it can."
+    },
+    {
+      "name": "linear",
+      "source": "./linear",
+      "version": "0.1.0",
+      "category": "project-management",
+      "tags": ["mcp", "remote", "oauth", "hooks"],
+      "description": "Reads and updates Linear issues, projects, and teams through Linear's hosted MCP server."
+    },
+    {
+      "name": "plugin-author",
+      "source": "./plugin-author",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "tags": ["skills", "validation"],
+      "description": "Build and validate Agent Plugins 1.0.0 packages for Fide."
+    }
+  ]
+}

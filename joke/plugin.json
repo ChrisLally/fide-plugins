@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "joke",
+  "version": "0.1.0",
+  "description": "Tells a short programming joke, about the current project when it can.",
+  "extensions": {
+    "work.fide": {}
+  }
+}
